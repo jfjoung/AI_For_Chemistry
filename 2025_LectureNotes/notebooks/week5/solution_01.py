@@ -25,4 +25,4 @@ esol['MorganFP'] = esol['Molecule'].apply(lambda mol: AllChem.GetMorganFingerpri
 esol.head()
 
 #Solution
-# %load https://raw.githubusercontent.com/jfjoung/AI_For_Chemistry/main/notebooks/week5/solution_01.py
+# %load https://raw.githubusercontent.com/jfjoung/AI_For_Chemistry/main/2025_LectureNotes/notebooks/week5/solution_01.py

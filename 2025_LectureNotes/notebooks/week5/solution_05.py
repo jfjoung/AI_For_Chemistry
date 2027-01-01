@@ -22,4 +22,4 @@ algorithms = {
 plot_inertia_and_silhouette(X_ex, algorithms, min_clusters=2, max_clusters=10)
 
 #Solution
-# %load https://raw.githubusercontent.com/jfjoung/AI_For_Chemistry/main/notebooks/week5/solution_05.py
+# %load https://raw.githubusercontent.com/jfjoung/AI_For_Chemistry/main/2025_LectureNotes/notebooks/week5/solution_05.py
